@@ -1,0 +1,179 @@
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.AssemblyReference.cache
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll.config
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.pdb
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.dll
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.dll
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.pdb
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.pdb
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CopyComplete
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.dll
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.pdb
+D:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll.config
+D:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll
+D:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.pdb
+D:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.dll
+D:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.dll
+D:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.pdb
+D:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.pdb
+D:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.AssemblyReference.cache
+D:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CoreCompileInputs.cache
+D:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CopyComplete
+D:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.dll
+D:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.pdb
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll.config
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.pdb
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.dll
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.dll
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.pdb
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.pdb
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.AssemblyReference.cache
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CoreCompileInputs.cache
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CopyComplete
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.dll
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.pdb
+F:\אסתי גנאור יט אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll.config
+F:\אסתי גנאור יט אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll
+F:\אסתי גנאור יט אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.pdb
+F:\אסתי גנאור יט אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.dll
+F:\אסתי גנאור יט אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.dll
+F:\אסתי גנאור יט אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.pdb
+F:\אסתי גנאור יט אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.pdb
+F:\אסתי גנאור יט אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.AssemblyReference.cache
+F:\אסתי גנאור יט אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CoreCompileInputs.cache
+F:\אסתי גנאור יט אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CopyComplete
+F:\אסתי גנאור יט אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.dll
+F:\אסתי גנאור יט אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.pdb
+D:\הגשה ראשונה - ספר פרוייקט\אסתי גנאור כו אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll.config
+D:\הגשה ראשונה - ספר פרוייקט\אסתי גנאור כו אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll
+D:\הגשה ראשונה - ספר פרוייקט\אסתי גנאור כו אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.pdb
+D:\הגשה ראשונה - ספר פרוייקט\אסתי גנאור כו אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.dll
+D:\הגשה ראשונה - ספר פרוייקט\אסתי גנאור כו אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.dll
+D:\הגשה ראשונה - ספר פרוייקט\אסתי גנאור כו אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.pdb
+D:\הגשה ראשונה - ספר פרוייקט\אסתי גנאור כו אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.pdb
+D:\הגשה ראשונה - ספר פרוייקט\אסתי גנאור כו אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.AssemblyReference.cache
+D:\הגשה ראשונה - ספר פרוייקט\אסתי גנאור כו אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CoreCompileInputs.cache
+D:\הגשה ראשונה - ספר פרוייקט\אסתי גנאור כו אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CopyComplete
+D:\הגשה ראשונה - ספר פרוייקט\אסתי גנאור כו אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.dll
+D:\הגשה ראשונה - ספר פרוייקט\אסתי גנאור כו אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.pdb
+C:\Users\Zharnest Family\Desktop\פיתוח אפליקציות אסתי גנאורכז אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll.config
+C:\Users\Zharnest Family\Desktop\פיתוח אפליקציות אסתי גנאורכז אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll
+C:\Users\Zharnest Family\Desktop\פיתוח אפליקציות אסתי גנאורכז אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.pdb
+C:\Users\Zharnest Family\Desktop\פיתוח אפליקציות אסתי גנאורכז אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.dll
+C:\Users\Zharnest Family\Desktop\פיתוח אפליקציות אסתי גנאורכז אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.dll
+C:\Users\Zharnest Family\Desktop\פיתוח אפליקציות אסתי גנאורכז אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.pdb
+C:\Users\Zharnest Family\Desktop\פיתוח אפליקציות אסתי גנאורכז אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.pdb
+C:\Users\Zharnest Family\Desktop\פיתוח אפליקציות אסתי גנאורכז אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.AssemblyReference.cache
+C:\Users\Zharnest Family\Desktop\פיתוח אפליקציות אסתי גנאורכז אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CoreCompileInputs.cache
+C:\Users\Zharnest Family\Desktop\פיתוח אפליקציות אסתי גנאורכז אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CopyComplete
+C:\Users\Zharnest Family\Desktop\פיתוח אפליקציות אסתי גנאורכז אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.dll
+C:\Users\Zharnest Family\Desktop\פיתוח אפליקציות אסתי גנאורכז אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.pdb
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאורכו   גיבוי אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll.config
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאורכו   גיבוי אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאורכו   גיבוי אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.pdb
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאורכו   גיבוי אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.dll
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאורכו   גיבוי אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.dll
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאורכו   גיבוי אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.pdb
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאורכו   גיבוי אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.pdb
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאורכו   גיבוי אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.AssemblyReference.cache
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאורכו   גיבוי אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאורכו   גיבוי אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CopyComplete
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאורכו   גיבוי אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.dll
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאורכו   גיבוי אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.pdb
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll.config
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.pdb
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.dll
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.dll
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.pdb
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.pdb
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.AssemblyReference.cache
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CopyComplete
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.dll
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.pdb
+F:\ג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll.config
+F:\ג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll
+F:\ג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.pdb
+F:\ג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.dll
+F:\ג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.dll
+F:\ג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.pdb
+F:\ג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.pdb
+F:\ג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.AssemblyReference.cache
+F:\ג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CoreCompileInputs.cache
+F:\ג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CopyComplete
+F:\ג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.dll
+F:\ג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.pdb
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll.config
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.pdb
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.dll
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.dll
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.pdb
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.pdb
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.AssemblyReference.cache
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CoreCompileInputs.cache
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CopyComplete
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.dll
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.pdb
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll.config
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.pdb
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.dll
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.dll
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.pdb
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.pdb
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.AssemblyReference.cache
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CoreCompileInputs.cache
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.dll
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.pdb
+D:\יג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll.config
+D:\יג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll
+D:\יג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.pdb
+D:\יג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.dll
+D:\יג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.dll
+D:\יג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.pdb
+D:\יג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.pdb
+D:\יג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.AssemblyReference.cache
+D:\יג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CoreCompileInputs.cache
+D:\יג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CopyComplete
+D:\יג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.dll
+D:\יג סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.pdb
+C:\Users\Owner\Desktop\‏‏יד סיון אסתי גנאור פיתוח אפילקציות - עותק\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll.config
+C:\Users\Owner\Desktop\‏‏יד סיון אסתי גנאור פיתוח אפילקציות - עותק\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll
+C:\Users\Owner\Desktop\‏‏יד סיון אסתי גנאור פיתוח אפילקציות - עותק\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.pdb
+C:\Users\Owner\Desktop\‏‏יד סיון אסתי גנאור פיתוח אפילקציות - עותק\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.dll
+C:\Users\Owner\Desktop\‏‏יד סיון אסתי גנאור פיתוח אפילקציות - עותק\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.dll
+C:\Users\Owner\Desktop\‏‏יד סיון אסתי גנאור פיתוח אפילקציות - עותק\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.pdb
+C:\Users\Owner\Desktop\‏‏יד סיון אסתי גנאור פיתוח אפילקציות - עותק\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.pdb
+C:\Users\Owner\Desktop\‏‏יד סיון אסתי גנאור פיתוח אפילקציות - עותק\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.AssemblyReference.cache
+C:\Users\Owner\Desktop\‏‏יד סיון אסתי גנאור פיתוח אפילקציות - עותק\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\‏‏יד סיון אסתי גנאור פיתוח אפילקציות - עותק\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CopyComplete
+C:\Users\Owner\Desktop\‏‏יד סיון אסתי גנאור פיתוח אפילקציות - עותק\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.dll
+C:\Users\Owner\Desktop\‏‏יד סיון אסתי גנאור פיתוח אפילקציות - עותק\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.pdb
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll.config
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.pdb
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.dll
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.dll
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.pdb
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.pdb
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.AssemblyReference.cache
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CopyComplete
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.dll
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.pdb
+C:\Users\Owner\Desktop\‏‏יט סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll.config
+C:\Users\Owner\Desktop\‏‏יט סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.dll
+C:\Users\Owner\Desktop\‏‏יט סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\WcfServiceLibrary2.pdb
+C:\Users\Owner\Desktop\‏‏יט סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.dll
+C:\Users\Owner\Desktop\‏‏יט סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.dll
+C:\Users\Owner\Desktop\‏‏יט סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\Model.pdb
+C:\Users\Owner\Desktop\‏‏יט סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\bin\Debug\ViewModal.pdb
+C:\Users\Owner\Desktop\‏‏יט סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.AssemblyReference.cache
+C:\Users\Owner\Desktop\‏‏יט סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\‏‏יט סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.csproj.CopyComplete
+C:\Users\Owner\Desktop\‏‏יט סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.dll
+C:\Users\Owner\Desktop\‏‏יט סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\WcfServiceLibrary2\obj\Debug\WcfServiceLibrary2.pdb

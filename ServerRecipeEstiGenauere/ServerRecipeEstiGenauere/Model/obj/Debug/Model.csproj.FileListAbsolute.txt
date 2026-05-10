@@ -1,0 +1,78 @@
+F:\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\bin\Debug\Model.dll
+F:\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\bin\Debug\Model.pdb
+F:\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.csproj.AssemblyReference.cache
+F:\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.csproj.CoreCompileInputs.cache
+F:\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.dll
+F:\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.pdb
+C:\Users\Zharnest Family\Desktop\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\bin\Debug\Model.dll
+C:\Users\Zharnest Family\Desktop\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\bin\Debug\Model.pdb
+C:\Users\Zharnest Family\Desktop\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.csproj.CoreCompileInputs.cache
+C:\Users\Zharnest Family\Desktop\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.dll
+C:\Users\Zharnest Family\Desktop\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.pdb
+C:\Users\Zharnest Family\Desktop\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.csproj.AssemblyReference.cache
+F:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\bin\Debug\Model.dll
+F:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\bin\Debug\Model.pdb
+F:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.csproj.AssemblyReference.cache
+F:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.csproj.CoreCompileInputs.cache
+F:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.dll
+F:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.pdb
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\bin\Debug\Model.dll
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\bin\Debug\Model.pdb
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.csproj.AssemblyReference.cache
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.dll
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.pdb
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\bin\Debug\Model.dll
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\bin\Debug\Model.pdb
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.csproj.AssemblyReference.cache
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.csproj.CoreCompileInputs.cache
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.dll
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.pdb
+F:\אסתי גנאור יט אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\bin\Debug\Model.dll
+F:\אסתי גנאור יט אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\bin\Debug\Model.pdb
+F:\אסתי גנאור יט אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.csproj.AssemblyReference.cache
+F:\אסתי גנאור יט אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.csproj.CoreCompileInputs.cache
+F:\אסתי גנאור יט אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.dll
+F:\אסתי גנאור יט אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.pdb
+D:\הגשה ראשונה - ספר פרוייקט\אסתי גנאור כו אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\bin\Debug\Model.dll
+D:\הגשה ראשונה - ספר פרוייקט\אסתי גנאור כו אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\bin\Debug\Model.pdb
+D:\הגשה ראשונה - ספר פרוייקט\אסתי גנאור כו אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.csproj.AssemblyReference.cache
+D:\הגשה ראשונה - ספר פרוייקט\אסתי גנאור כו אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.csproj.CoreCompileInputs.cache
+D:\הגשה ראשונה - ספר פרוייקט\אסתי גנאור כו אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.dll
+D:\הגשה ראשונה - ספר פרוייקט\אסתי גנאור כו אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.pdb
+C:\Users\Zharnest Family\Desktop\פיתוח אפליקציות אסתי גנאורכז אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\bin\Debug\Model.dll
+C:\Users\Zharnest Family\Desktop\פיתוח אפליקציות אסתי גנאורכז אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\bin\Debug\Model.pdb
+C:\Users\Zharnest Family\Desktop\פיתוח אפליקציות אסתי גנאורכז אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.csproj.AssemblyReference.cache
+C:\Users\Zharnest Family\Desktop\פיתוח אפליקציות אסתי גנאורכז אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.csproj.CoreCompileInputs.cache
+C:\Users\Zharnest Family\Desktop\פיתוח אפליקציות אסתי גנאורכז אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.dll
+C:\Users\Zharnest Family\Desktop\פיתוח אפליקציות אסתי גנאורכז אייר\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.pdb
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\bin\Debug\Model.dll
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\bin\Debug\Model.pdb
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.csproj.AssemblyReference.cache
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.dll
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.pdb
+C:\Users\Owner\Desktop\‏‏יד סיון אסתי גנאור פיתוח אפילקציות - עותק\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\bin\Debug\Model.dll
+C:\Users\Owner\Desktop\‏‏יד סיון אסתי גנאור פיתוח אפילקציות - עותק\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\bin\Debug\Model.pdb
+C:\Users\Owner\Desktop\‏‏יד סיון אסתי גנאור פיתוח אפילקציות - עותק\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.csproj.AssemblyReference.cache
+C:\Users\Owner\Desktop\‏‏יד סיון אסתי גנאור פיתוח אפילקציות - עותק\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\‏‏יד סיון אסתי גנאור פיתוח אפילקציות - עותק\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.dll
+C:\Users\Owner\Desktop\‏‏יד סיון אסתי גנאור פיתוח אפילקציות - עותק\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.pdb
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\bin\Debug\Model.dll
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\bin\Debug\Model.pdb
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.csproj.AssemblyReference.cache
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.dll
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.pdb
+C:\Users\Owner\Desktop\‏‏יט סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\bin\Debug\Model.dll
+C:\Users\Owner\Desktop\‏‏יט סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\bin\Debug\Model.pdb
+C:\Users\Owner\Desktop\‏‏יט סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.csproj.AssemblyReference.cache
+C:\Users\Owner\Desktop\‏‏יט סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\‏‏יט סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.dll
+C:\Users\Owner\Desktop\‏‏יט סיון אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.pdb
+C:\Users\genau_lgo0yt5\Desktop\מוכן לבגרות אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\bin\Debug\Model.dll
+C:\Users\genau_lgo0yt5\Desktop\מוכן לבגרות אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\bin\Debug\Model.pdb
+C:\Users\genau_lgo0yt5\Desktop\מוכן לבגרות אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.csproj.AssemblyReference.cache
+C:\Users\genau_lgo0yt5\Desktop\מוכן לבגרות אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.csproj.CoreCompileInputs.cache
+C:\Users\genau_lgo0yt5\Desktop\מוכן לבגרות אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.dll
+C:\Users\genau_lgo0yt5\Desktop\מוכן לבגרות אסתי גנאור פיתוח אפילקציות\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\Model\obj\Debug\Model.pdb

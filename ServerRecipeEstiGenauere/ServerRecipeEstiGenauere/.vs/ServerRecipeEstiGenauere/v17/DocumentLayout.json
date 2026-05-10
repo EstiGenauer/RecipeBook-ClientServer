@@ -1,0 +1,366 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B903C3D-77A0-4B4E-88DE-BC542FFD129F}|WcfServiceLibrary2\\WcfServiceLibrary2.csproj|C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\wcfservicelibrary2\\recipeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B903C3D-77A0-4B4E-88DE-BC542FFD129F}|WcfServiceLibrary2\\WcfServiceLibrary2.csproj|solutionrelative:wcfservicelibrary2\\recipeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B903C3D-77A0-4B4E-88DE-BC542FFD129F}|WcfServiceLibrary2\\WcfServiceLibrary2.csproj|C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\wcfservicelibrary2\\irecipeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B903C3D-77A0-4B4E-88DE-BC542FFD129F}|WcfServiceLibrary2\\WcfServiceLibrary2.csproj|solutionrelative:wcfservicelibrary2\\irecipeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D75F7F30-6353-4690-A019-A534D3C7B54A}|Host\\Host.csproj|c:\\users\\genau_lgo0yt5\\desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\serverrecipeestigenauere\\serverrecipeestigenauere\\host\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D75F7F30-6353-4690-A019-A534D3C7B54A}|Host\\Host.csproj|solutionrelative:host\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C5074D9-02F3-45D4-8792-DCED35BB242F}|Model\\Model.csproj|C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\model\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C5074D9-02F3-45D4-8792-DCED35BB242F}|Model\\Model.csproj|solutionrelative:model\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E885B37-6B37-47C6-B6B1-40347F3F6D1A}|ViewModal\\ViewModal.csproj|C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\viewmodal\\basedb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E885B37-6B37-47C6-B6B1-40347F3F6D1A}|ViewModal\\ViewModal.csproj|solutionrelative:viewmodal\\basedb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E885B37-6B37-47C6-B6B1-40347F3F6D1A}|ViewModal\\ViewModal.csproj|C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\viewmodal\\ingredients.bd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E885B37-6B37-47C6-B6B1-40347F3F6D1A}|ViewModal\\ViewModal.csproj|solutionrelative:viewmodal\\ingredients.bd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E885B37-6B37-47C6-B6B1-40347F3F6D1A}|ViewModal\\ViewModal.csproj|C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\viewmodal\\favoriterecipesdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E885B37-6B37-47C6-B6B1-40347F3F6D1A}|ViewModal\\ViewModal.csproj|solutionrelative:viewmodal\\favoriterecipesdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E885B37-6B37-47C6-B6B1-40347F3F6D1A}|ViewModal\\ViewModal.csproj|C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\viewmodal\\ratingdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E885B37-6B37-47C6-B6B1-40347F3F6D1A}|ViewModal\\ViewModal.csproj|solutionrelative:viewmodal\\ratingdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E885B37-6B37-47C6-B6B1-40347F3F6D1A}|ViewModal\\ViewModal.csproj|C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\viewmodal\\recipesdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E885B37-6B37-47C6-B6B1-40347F3F6D1A}|ViewModal\\ViewModal.csproj|solutionrelative:viewmodal\\recipesdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C5074D9-02F3-45D4-8792-DCED35BB242F}|Model\\Model.csproj|C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\model\\recipeingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C5074D9-02F3-45D4-8792-DCED35BB242F}|Model\\Model.csproj|solutionrelative:model\\recipeingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C5074D9-02F3-45D4-8792-DCED35BB242F}|Model\\Model.csproj|C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\model\\rating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C5074D9-02F3-45D4-8792-DCED35BB242F}|Model\\Model.csproj|solutionrelative:model\\rating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C5074D9-02F3-45D4-8792-DCED35BB242F}|Model\\Model.csproj|C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\model\\folder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C5074D9-02F3-45D4-8792-DCED35BB242F}|Model\\Model.csproj|solutionrelative:model\\folder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_GENAU_LGO0YT5_DOCUMENTS_DATABASEZEHAVA.MDF/True/SqlTable/dbo.City.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\genau_lgo0yt5\\Desktop\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9\u05DD \u05E4\u05E8\u05D8\u05D9\u05DD\\Shopz0.1\\ViewModle\\BaseDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E885B37-6B37-47C6-B6B1-40347F3F6D1A}|ViewModal\\ViewModal.csproj|C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\viewmodal\\folderdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E885B37-6B37-47C6-B6B1-40347F3F6D1A}|ViewModal\\ViewModal.csproj|solutionrelative:viewmodal\\folderdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C5074D9-02F3-45D4-8792-DCED35BB242F}|Model\\Model.csproj|C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\model\\yechidot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C5074D9-02F3-45D4-8792-DCED35BB242F}|Model\\Model.csproj|solutionrelative:model\\yechidot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C5074D9-02F3-45D4-8792-DCED35BB242F}|Model\\Model.csproj|C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\model\\recipes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C5074D9-02F3-45D4-8792-DCED35BB242F}|Model\\Model.csproj|solutionrelative:model\\recipes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C5074D9-02F3-45D4-8792-DCED35BB242F}|Model\\Model.csproj|C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\model\\recipemessages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C5074D9-02F3-45D4-8792-DCED35BB242F}|Model\\Model.csproj|solutionrelative:model\\recipemessages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C5074D9-02F3-45D4-8792-DCED35BB242F}|Model\\Model.csproj|C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\model\\ingredients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C5074D9-02F3-45D4-8792-DCED35BB242F}|Model\\Model.csproj|solutionrelative:model\\ingredients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C5074D9-02F3-45D4-8792-DCED35BB242F}|Model\\Model.csproj|C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\model\\favoriterecipes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C5074D9-02F3-45D4-8792-DCED35BB242F}|Model\\Model.csproj|solutionrelative:model\\favoriterecipes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E885B37-6B37-47C6-B6B1-40347F3F6D1A}|ViewModal\\ViewModal.csproj|C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\viewmodal\\yechidotdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E885B37-6B37-47C6-B6B1-40347F3F6D1A}|ViewModal\\ViewModal.csproj|solutionrelative:viewmodal\\yechidotdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\\u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05DC\u05D9\u05E7\u05E6\u05D9\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\Model\\Users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\Host\\Program.cs",
+              "RelativeDocumentMoniker": "Host\\Program.cs",
+              "ToolTip": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\Host\\Program.cs",
+              "RelativeToolTip": "Host\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T10:46:01.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RecipeService.cs",
+              "DocumentMoniker": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\WcfServiceLibrary2\\RecipeService.cs",
+              "RelativeDocumentMoniker": "WcfServiceLibrary2\\RecipeService.cs",
+              "ToolTip": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\WcfServiceLibrary2\\RecipeService.cs",
+              "RelativeToolTip": "WcfServiceLibrary2\\RecipeService.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAwDEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T10:45:33.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IRecipeService.cs",
+              "DocumentMoniker": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\WcfServiceLibrary2\\IRecipeService.cs",
+              "RelativeDocumentMoniker": "WcfServiceLibrary2\\IRecipeService.cs",
+              "ToolTip": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\WcfServiceLibrary2\\IRecipeService.cs",
+              "RelativeToolTip": "WcfServiceLibrary2\\IRecipeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T10:45:11.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RecipesDB.cs",
+              "DocumentMoniker": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\ViewModal\\RecipesDB.cs",
+              "RelativeDocumentMoniker": "ViewModal\\RecipesDB.cs",
+              "ToolTip": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\ViewModal\\RecipesDB.cs",
+              "RelativeToolTip": "ViewModal\\RecipesDB.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T10:38:43.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "dbo.City.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_GENAU_LGO0YT5_DOCUMENTS_DATABASEZEHAVA.MDF/True/SqlTable/dbo.City.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_GENAU_LGO0YT5_DOCUMENTS_DATABASEZEHAVA.MDF/True/SqlTable/dbo.City.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-29T16:17:45.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BaseDB.cs",
+              "DocumentMoniker": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9\u05DD \u05E4\u05E8\u05D8\u05D9\u05DD\\Shopz0.1\\ViewModle\\BaseDB.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9\u05DD \u05E4\u05E8\u05D8\u05D9\u05DD\\Shopz0.1\\ViewModle\\BaseDB.cs",
+              "ToolTip": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9\u05DD \u05E4\u05E8\u05D8\u05D9\u05DD\\Shopz0.1\\ViewModle\\BaseDB.cs",
+              "RelativeToolTip": "..\\..\\..\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9\u05DD \u05E4\u05E8\u05D8\u05D9\u05DD\\Shopz0.1\\ViewModle\\BaseDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T16:15:03.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RatingDB.cs",
+              "DocumentMoniker": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\ViewModal\\RatingDB.cs",
+              "RelativeDocumentMoniker": "ViewModal\\RatingDB.cs",
+              "ToolTip": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\ViewModal\\RatingDB.cs",
+              "RelativeToolTip": "ViewModal\\RatingDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T19:57:32.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FolderDB.cs",
+              "DocumentMoniker": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\ViewModal\\FolderDB.cs",
+              "RelativeDocumentMoniker": "ViewModal\\FolderDB.cs",
+              "ToolTip": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\ViewModal\\FolderDB.cs",
+              "RelativeToolTip": "ViewModal\\FolderDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T19:57:28.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Folder.cs",
+              "DocumentMoniker": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\Model\\Folder.cs",
+              "RelativeDocumentMoniker": "Model\\Folder.cs",
+              "ToolTip": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\Model\\Folder.cs",
+              "RelativeToolTip": "Model\\Folder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T19:55:35.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\Model\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Model\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\Model\\BaseEntity.cs",
+              "RelativeToolTip": "Model\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T19:50:47.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Yechidot.cs",
+              "DocumentMoniker": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\Model\\Yechidot.cs",
+              "RelativeDocumentMoniker": "Model\\Yechidot.cs",
+              "ToolTip": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\Model\\Yechidot.cs",
+              "RelativeToolTip": "Model\\Yechidot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T19:50:39.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Rating.cs",
+              "DocumentMoniker": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\Model\\Rating.cs",
+              "RelativeDocumentMoniker": "Model\\Rating.cs",
+              "ToolTip": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\Model\\Rating.cs",
+              "RelativeToolTip": "Model\\Rating.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T19:50:39.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RecipeMessages.cs",
+              "DocumentMoniker": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\Model\\RecipeMessages.cs",
+              "RelativeDocumentMoniker": "Model\\RecipeMessages.cs",
+              "ToolTip": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\Model\\RecipeMessages.cs",
+              "RelativeToolTip": "Model\\RecipeMessages.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T19:50:39.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FavoriteRecipes.cs",
+              "DocumentMoniker": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\Model\\FavoriteRecipes.cs",
+              "RelativeDocumentMoniker": "Model\\FavoriteRecipes.cs",
+              "ToolTip": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\Model\\FavoriteRecipes.cs",
+              "RelativeToolTip": "Model\\FavoriteRecipes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T19:50:39.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Ingredients.BD.cs",
+              "DocumentMoniker": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\ViewModal\\Ingredients.BD.cs",
+              "RelativeDocumentMoniker": "ViewModal\\Ingredients.BD.cs",
+              "ToolTip": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\ViewModal\\Ingredients.BD.cs",
+              "RelativeToolTip": "ViewModal\\Ingredients.BD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T19:50:39.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BaseDB.cs",
+              "DocumentMoniker": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\ViewModal\\BaseDB.cs",
+              "RelativeDocumentMoniker": "ViewModal\\BaseDB.cs",
+              "ToolTip": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\ViewModal\\BaseDB.cs",
+              "RelativeToolTip": "ViewModal\\BaseDB.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAuwDQAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T19:50:39.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FavoriteRecipesDB.cs",
+              "DocumentMoniker": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\ViewModal\\FavoriteRecipesDB.cs",
+              "RelativeDocumentMoniker": "ViewModal\\FavoriteRecipesDB.cs",
+              "ToolTip": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\ViewModal\\FavoriteRecipesDB.cs",
+              "RelativeToolTip": "ViewModal\\FavoriteRecipesDB.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T19:50:39.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RecipeIngredient.cs",
+              "DocumentMoniker": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\Model\\RecipeIngredient.cs",
+              "RelativeDocumentMoniker": "Model\\RecipeIngredient.cs",
+              "ToolTip": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\Model\\RecipeIngredient.cs",
+              "RelativeToolTip": "Model\\RecipeIngredient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T19:50:39.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Recipes.cs",
+              "DocumentMoniker": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\Model\\Recipes.cs",
+              "RelativeDocumentMoniker": "Model\\Recipes.cs",
+              "ToolTip": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\Model\\Recipes.cs",
+              "RelativeToolTip": "Model\\Recipes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T19:50:39.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Users.cs",
+              "DocumentMoniker": "E:\\\u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05DC\u05D9\u05E7\u05E6\u05D9\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\Model\\Users.cs",
+              "ToolTip": "E:\\\u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05DC\u05D9\u05E7\u05E6\u05D9\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\Model\\Users.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T19:50:39.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Ingredients.cs",
+              "DocumentMoniker": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\Model\\Ingredients.cs",
+              "RelativeDocumentMoniker": "Model\\Ingredients.cs",
+              "ToolTip": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\Model\\Ingredients.cs",
+              "RelativeToolTip": "Model\\Ingredients.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAzwBEAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T19:50:39.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "YechidotDB.cs",
+              "DocumentMoniker": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\ViewModal\\YechidotDB.cs",
+              "RelativeDocumentMoniker": "ViewModal\\YechidotDB.cs",
+              "ToolTip": "C:\\Users\\genau_lgo0yt5\\Desktop\\\u05DE\u05D5\u05DB\u05DF \u05DC\u05D1\u05D2\u05E8\u05D5\u05EA \u05D0\u05E1\u05EA\u05D9 \u05D2\u05E0\u05D0\u05D5\u05E8 \u05E4\u05D9\u05EA\u05D5\u05D7 \u05D0\u05E4\u05D9\u05DC\u05E7\u05E6\u05D9\u05D5\u05EA\\ServerRecipeEstiGenauere\\ServerRecipeEstiGenauere\\ViewModal\\YechidotDB.cs",
+              "RelativeToolTip": "ViewModal\\YechidotDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T19:50:39.864Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

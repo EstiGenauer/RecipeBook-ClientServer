@@ -1,0 +1,64 @@
+F:\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+F:\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+F:\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+F:\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+F:\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+F:\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\Model.dll
+F:\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\ViewModal.dll
+F:\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\Model.pdb
+F:\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\ViewModal.pdb
+F:\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CopyComplete
+F:\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+F:\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
+C:\Users\Zharnest Family\Desktop\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+C:\Users\Zharnest Family\Desktop\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+C:\Users\Zharnest Family\Desktop\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+C:\Users\Zharnest Family\Desktop\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\Model.dll
+C:\Users\Zharnest Family\Desktop\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\ViewModal.dll
+C:\Users\Zharnest Family\Desktop\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\Model.pdb
+C:\Users\Zharnest Family\Desktop\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\ViewModal.pdb
+C:\Users\Zharnest Family\Desktop\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+C:\Users\Zharnest Family\Desktop\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\Zharnest Family\Desktop\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+C:\Users\Zharnest Family\Desktop\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
+C:\Users\Zharnest Family\Desktop\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CopyComplete
+F:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+F:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+F:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+F:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\Model.dll
+F:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\ViewModal.dll
+F:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\Model.pdb
+F:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\ViewModal.pdb
+F:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+F:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+F:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CopyComplete
+F:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+F:\פרוייקטים תשפד\TO FIX\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\Model.dll
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\ViewModal.dll
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\Model.pdb
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\ViewModal.pdb
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CopyComplete
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+C:\Users\Owner\Desktop\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
+G:\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+G:\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+G:\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+G:\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\Model.dll
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\ViewModal.dll
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\Model.pdb
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\bin\Debug\ViewModal.pdb
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CopyComplete
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+D:\אסתי גנאור יג אייר\פיתוח אפליקציות אסתי גנאור\ServerRecipeEstiGenauere\ServerRecipeEstiGenauere\ConsoleApp1\obj\Debug\ConsoleApp1.pdb

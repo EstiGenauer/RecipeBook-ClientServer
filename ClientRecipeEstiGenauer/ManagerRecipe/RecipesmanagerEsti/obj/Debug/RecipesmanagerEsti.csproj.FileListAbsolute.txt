@@ -1,0 +1,139 @@
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.csproj.AssemblyReference.cache
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\1A_HomePage.g.cs
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\2A_MessagesPage.g.cs
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\3B_AddIngredientPage.g.cs
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\3C_UpdateIngredientPage.g.cs
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\3A_IngredientsPage.g.cs
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\4A_UnitsPage.g.cs
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\4B_AddUnitPage.g.cs
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\4C_UpdateUnitPage.g.cs
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\Window1SignIn.g.cs
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\Window2HomePage.g.cs
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\App.g.cs
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti_MarkupCompile.cache
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti_MarkupCompile.lref
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\bin\Debug\RecipesmanagerEsti.exe.config
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\bin\Debug\RecipesmanagerEsti.exe
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\bin\Debug\RecipesmanagerEsti.pdb
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\bin\Debug\HamburgerMenu.dll
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\1A_HomePage.baml
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\2A_MessagesPage.baml
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\3B_AddIngredientPage.baml
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\3C_UpdateIngredientPage.baml
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\3A_IngredientsPage.baml
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\4A_UnitsPage.baml
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\4B_AddUnitPage.baml
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\4C_UpdateUnitPage.baml
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\Window1SignIn.baml
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\Window2HomePage.baml
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.g.resources
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.Properties.Resources.resources
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.csproj.GenerateResource.cache
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.csproj.CopyComplete
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.exe
+C:\Users\Owner\Desktop\‏‏פיתוח   כח אייר אפליקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.pdb
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\bin\Debug\RecipesmanagerEsti.exe.config
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\bin\Debug\RecipesmanagerEsti.exe
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\bin\Debug\RecipesmanagerEsti.pdb
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\bin\Debug\HamburgerMenu.dll
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.csproj.AssemblyReference.cache
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\1A_HomePage.g.cs
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\2A_MessagesPage.g.cs
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\3B_AddIngredientPage.g.cs
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\3C_UpdateIngredientPage.g.cs
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\3A_IngredientsPage.g.cs
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\4A_UnitsPage.g.cs
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\4B_AddUnitPage.g.cs
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\4C_UpdateUnitPage.g.cs
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\Window1SignIn.g.cs
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\Window2HomePage.g.cs
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\App.g.cs
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti_MarkupCompile.cache
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti_MarkupCompile.lref
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\1A_HomePage.baml
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\2A_MessagesPage.baml
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\3B_AddIngredientPage.baml
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\3C_UpdateIngredientPage.baml
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\3A_IngredientsPage.baml
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\4A_UnitsPage.baml
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\4B_AddUnitPage.baml
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\4C_UpdateUnitPage.baml
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\Window1SignIn.baml
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\Window2HomePage.baml
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.g.resources
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.Properties.Resources.resources
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.csproj.GenerateResource.cache
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.csproj.CoreCompileInputs.cache
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.csproj.CopyComplete
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.exe
+D:\ג סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.pdb
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\bin\Debug\RecipesmanagerEsti.exe.config
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\bin\Debug\RecipesmanagerEsti.exe
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\bin\Debug\RecipesmanagerEsti.pdb
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\bin\Debug\HamburgerMenu.dll
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.csproj.AssemblyReference.cache
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\1A_HomePage.g.cs
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\2A_MessagesPage.g.cs
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\3B_AddIngredientPage.g.cs
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\3C_UpdateIngredientPage.g.cs
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\3A_IngredientsPage.g.cs
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\4A_UnitsPage.g.cs
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\4B_AddUnitPage.g.cs
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\4C_UpdateUnitPage.g.cs
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\Window1SignIn.g.cs
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\Window2HomePage.g.cs
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\App.g.cs
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti_MarkupCompile.cache
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti_MarkupCompile.lref
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\1A_HomePage.baml
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\2A_MessagesPage.baml
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\3B_AddIngredientPage.baml
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\3C_UpdateIngredientPage.baml
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\3A_IngredientsPage.baml
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\4A_UnitsPage.baml
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\4B_AddUnitPage.baml
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\4C_UpdateUnitPage.baml
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\Window1SignIn.baml
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\Window2HomePage.baml
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.g.resources
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.Properties.Resources.resources
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.csproj.GenerateResource.cache
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.csproj.CoreCompileInputs.cache
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.exe
+D:\פרוייקטים אחרי שבועות\י סיון אסתי גנאור פיתוח אפילקציות\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.pdb
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\bin\Debug\RecipesmanagerEsti.exe.config
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\bin\Debug\RecipesmanagerEsti.exe
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\bin\Debug\RecipesmanagerEsti.pdb
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\bin\Debug\HamburgerMenu.dll
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.csproj.AssemblyReference.cache
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\1A_HomePage.g.cs
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\2A_MessagesPage.g.cs
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\3B_AddIngredientPage.g.cs
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\3C_UpdateIngredientPage.g.cs
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\3A_IngredientsPage.g.cs
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\4A_UnitsPage.g.cs
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\4B_AddUnitPage.g.cs
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\4C_UpdateUnitPage.g.cs
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\Window1SignIn.g.cs
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\Window2HomePage.g.cs
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\App.g.cs
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti_MarkupCompile.cache
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti_MarkupCompile.lref
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\1A_HomePage.baml
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\2A_MessagesPage.baml
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\3B_AddIngredientPage.baml
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\3C_UpdateIngredientPage.baml
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\3A_IngredientsPage.baml
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\4A_UnitsPage.baml
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\4B_AddUnitPage.baml
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\4C_UpdateUnitPage.baml
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\Window1SignIn.baml
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\Window2HomePage.baml
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.g.resources
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.Properties.Resources.resources
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.csproj.GenerateResource.cache
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.csproj.CopyComplete
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.exe
+C:\Users\Owner\Desktop\‏‏יח סיון אסתי גנאור פיתוח אפילקציות - ע\ClientRecipeEstiGenauer\ManagerRecipe\RecipesmanagerEsti\obj\Debug\RecipesmanagerEsti.pdb
