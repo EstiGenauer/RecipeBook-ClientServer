@@ -1,0 +1,64 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ include "recipebook.fullname" . }}-backend
+  namespace: {{ .Values.namespace }}
+  labels:
+    {{- include "recipebook.labels" . | nindent 4 }}
+    app.kubernetes.io/component: backend
+spec:
+  replicas: {{ .Values.replicaCount.backend }}
+  selector:
+    matchLabels:
+      {{- include "recipebook.backendSelectorLabels" . | nindent 6 }}
+  template:
+    metadata:
+      labels:
+        {{- include "recipebook.backendSelectorLabels" . | nindent 8 }}
+    spec:
+      containers:
+        - name: backend
+          image: "{{ .Values.image.backend.repository }}:{{ .Values.image.backend.tag }}"
+          imagePullPolicy: {{ .Values.image.backend.pullPolicy }}
+          ports:
+            - containerPort: {{ .Values.service.backend.port }}
+              name: http
+          env:
+            {{- range $key, $val := .Values.env.backend }}
+            - name: {{ $key }}
+              value: {{ $val | quote }}
+            {{- end }}
+          volumeMounts:
+            {{- if .Values.persistence.db.enabled }}
+            - name: db
+              mountPath: {{ .Values.persistence.db.mountPath }}
+            {{- end }}
+            {{- if .Values.persistence.pictures.enabled }}
+            - name: pictures
+              mountPath: {{ .Values.persistence.pictures.mountPath }}
+            {{- end }}
+          readinessProbe:
+            httpGet:
+              path: /api/recipes
+              port: {{ .Values.service.backend.port }}
+            initialDelaySeconds: 15
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /api/recipes
+              port: {{ .Values.service.backend.port }}
+            initialDelaySeconds: 45
+            periodSeconds: 30
+          resources:
+            {{- toYaml .Values.resources.backend | nindent 12 }}
+      volumes:
+        {{- if .Values.persistence.db.enabled }}
+        - name: db
+          persistentVolumeClaim:
+            claimName: {{ include "recipebook.fullname" . }}-db
+        {{- end }}
+        {{- if .Values.persistence.pictures.enabled }}
+        - name: pictures
+          persistentVolumeClaim:
+            claimName: {{ include "recipebook.fullname" . }}-pictures
+        {{- end }}
