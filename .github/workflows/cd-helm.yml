@@ -1,0 +1,65 @@
+name: CD — Deploy with Helm (manual)
+
+# הרצה ידנית בלבד — לתרגול DevOps.
+# דורש cluster עם kubectl מוגדר (או KUBECONFIG secret).
+
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: 'Target environment'
+        required: true
+        default: dev
+        type: choice
+        options:
+          - dev
+          - staging
+      image_tag:
+        description: 'Docker image tag (backend + frontend)'
+        required: true
+        default: latest
+
+jobs:
+  deploy:
+    name: Helm upgrade
+    runs-on: ubuntu-latest
+    environment: ${{ inputs.environment }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Helm
+        uses: azure/setup-helm@v4
+        with:
+          version: v3.14.4
+
+      - name: Set up kubectl
+        uses: azure/setup-kubectl@v4
+
+      # Uncomment and add KUBECONFIG secret when you have a cluster:
+      # - name: Configure kubeconfig
+      #   run: |
+      #     mkdir -p ~/.kube
+      #     echo "${{ secrets.KUBECONFIG }}" | base64 -d > ~/.kube/config
+
+      - name: Helm upgrade (dry-run)
+        run: |
+          VALUES_FILE="Web-RecipeBook-EN/devops/helm/recipebook/values-dev.yaml"
+          if [ "${{ inputs.environment }}" = "staging" ]; then
+            VALUES_FILE="Web-RecipeBook-EN/devops/helm/recipebook/values.yaml"
+          fi
+          helm upgrade --install recipebook Web-RecipeBook-EN/devops/helm/recipebook \
+            --namespace recipebook --create-namespace \
+            --values "$VALUES_FILE" \
+            --set image.backend.tag=${{ inputs.image_tag }} \
+            --set image.frontend.tag=${{ inputs.image_tag }} \
+            --dry-run --debug
+
+      # Uncomment when kubeconfig is ready:
+      # - name: Helm upgrade (apply)
+      #   run: |
+      #     helm upgrade --install recipebook Web-RecipeBook-EN/devops/helm/recipebook \
+      #       --namespace recipebook --create-namespace \
+      #       --values "$VALUES_FILE" \
+      #       --set image.backend.tag=${{ inputs.image_tag }} \
+      #       --set image.frontend.tag=${{ inputs.image_tag }} \
+      #       --wait --timeout 5m

@@ -1,0 +1,14 @@
+# Development / minikube overrides
+
+image:
+  backend:
+    pullPolicy: Never
+  frontend:
+    pullPolicy: Never
+
+ingress:
+  host: recipebook.local
+
+replicaCount:
+  backend: 1
+  frontend: 1

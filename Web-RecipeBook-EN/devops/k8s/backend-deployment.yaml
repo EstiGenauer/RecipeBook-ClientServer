@@ -1,0 +1,65 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: backend
+  namespace: recipebook
+  labels:
+    app.kubernetes.io/name: recipebook
+    app.kubernetes.io/component: backend
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: recipebook
+      app.kubernetes.io/component: backend
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: recipebook
+        app.kubernetes.io/component: backend
+    spec:
+      containers:
+        - name: backend
+          # Replace with your GHCR image after CI runs, or build locally for minikube
+          image: ghcr.io/estigenauer/recipebook-clientserver/backend:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 3001
+              name: http
+          env:
+            - name: NODE_ENV
+              value: production
+            - name: PORT
+              value: "3001"
+          volumeMounts:
+            - name: db
+              mountPath: /DB
+            - name: pictures
+              mountPath: /app/pictures
+          readinessProbe:
+            httpGet:
+              path: /api/recipes
+              port: 3001
+            initialDelaySeconds: 15
+            periodSeconds: 10
+            failureThreshold: 6
+          livenessProbe:
+            httpGet:
+              path: /api/recipes
+              port: 3001
+            initialDelaySeconds: 45
+            periodSeconds: 30
+          resources:
+            requests:
+              cpu: 100m
+              memory: 256Mi
+            limits:
+              cpu: 500m
+              memory: 512Mi
+      volumes:
+        - name: db
+          persistentVolumeClaim:
+            claimName: recipebook-db
+        - name: pictures
+          persistentVolumeClaim:
+            claimName: recipebook-pictures

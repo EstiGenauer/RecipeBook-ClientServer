@@ -1,0 +1,33 @@
+{{- if .Values.persistence.db.enabled }}
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: {{ include "recipebook.fullname" . }}-db
+  namespace: {{ .Values.namespace }}
+  labels:
+    {{- include "recipebook.labels" . | nindent 4 }}
+    app.kubernetes.io/component: backend
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: {{ .Values.persistence.db.size }}
+{{- end }}
+---
+{{- if .Values.persistence.pictures.enabled }}
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: {{ include "recipebook.fullname" . }}-pictures
+  namespace: {{ .Values.namespace }}
+  labels:
+    {{- include "recipebook.labels" . | nindent 4 }}
+    app.kubernetes.io/component: backend
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: {{ .Values.persistence.pictures.size }}
+{{- end }}

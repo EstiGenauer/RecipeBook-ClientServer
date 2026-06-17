@@ -1,0 +1,12 @@
+apiVersion: v2
+name: recipebook
+description: Tastes from Home — Recipe Book Web App (Helm chart)
+type: application
+version: 0.1.0
+appVersion: "1.0.0"
+keywords:
+  - recipebook
+  - react
+  - nodejs
+maintainers:
+  - name: Esti Genauer
