@@ -1,0 +1,15 @@
+**/node_modules
+**/.git
+**/.gitignore
+**/.cursor
+**/dist
+**/*.md
+**/.env
+**/.env.*
+**/terminals
+
+# Keep DB schema/seed in image; runtime DB file comes from volume
+DB/*.db
+DB/*.db-journal
+DB/*.db-wal
+DB/*.db-shm
